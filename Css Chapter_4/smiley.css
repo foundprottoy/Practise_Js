@@ -1,0 +1,31 @@
+#smiley_face{
+    width: 200px;
+    height: 200px;
+    background-color: #FFCC4D;
+    border-radius: 50%;
+}
+
+
+#mouth{
+    width: 100px;
+    height: 30px;
+    background-color: rgb(248, 252, 254);
+    border-radius: 0 0 15px 15px;
+    position: absolute;
+    top: 135px;
+    left: 55px;
+}
+
+#left_eye,#right_eye{
+width: 35px;
+height: 35px;
+background-color: black;
+border-radius: 50%;
+display: inline-block;
+position: absolute;
+top: 50px;
+left: 50px; 
+}
+#right_eye{
+    left: 130px;
+}

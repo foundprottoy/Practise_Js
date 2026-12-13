@@ -1,0 +1,22 @@
+#cointainer{
+    height: 300px;
+    width: 80%;
+    background-color: aliceblue;
+    border: 2px solid black;
+    margin: 10px auto;
+    display: flex;
+    flex-direction: row;
+     flex-wrap: wrap;
+     align-content: flex-end;
+}
+h1{
+    text-align: center;
+}
+#cointainer div{
+    height: 100px;
+    width: 50px;
+    color: white;
+    font-size: 1rem;
+    text-align: center;
+
+}

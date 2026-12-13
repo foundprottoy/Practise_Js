@@ -1,0 +1,124 @@
+*{
+    margin: 0;
+    padding: 0;
+   font-family: "Poppins", sans-serif;
+}
+
+#main_box{
+   background: url(photo.jpg);
+   height: 100vh;
+    background-size: cover;
+}
+.btn_one{
+    color: white;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 40px;
+    position: absolute;
+    left: 20px;
+    top: 12px;
+    cursor: pointer;
+}
+
+.btn_two{
+    color: white;
+    font-size: 25px;
+    font-weight: 700;
+    line-height: 40px;
+    position: absolute;
+    left: 260px;
+    top: 14px;
+    /* opacity: 0; */
+    cursor: pointer;
+}
+
+.sidebar_menu{
+    position: fixed;
+    background-color: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 0 16px  rgba(255, 255, 255, 0.5);
+    height: 100vh;
+    width: 300px;
+    left: -300px;
+    transition: all 0.3s linear;
+}
+
+.sidebar_menu .logo{
+    width: 100%;
+    line-height: 60px;
+    position: absolute;
+    left: 10x;
+    box-shadow: 0 2px 6px  rgba(255, 255, 255, 0.5);
+    height: 60px;
+}
+
+.sidebar_menu .logo a {
+color: white;
+text-decoration: none;
+font-size: 26px;
+position: absolute;
+left: 50px;
+}
+
+
+.sidebar_menu .menu{
+    position: absolute;
+    top: 80px;
+    width: 100%;
+}
+.sidebar_menu .menu li{
+   margin: 6px;
+   padding: 14px 20px;
+}
+.sidebar_menu .menu li i {
+    font-size: 30px;
+    color: white;
+    padding-right: 6px;
+}
+
+.sidebar_menu .menu a {
+    font-size: 25px;
+    color: white;
+    text-decoration: none;
+}
+
+#main_box #check {
+   display: none;
+}
+
+
+.sidebar_menu .social_media {
+    position: absolute;
+   left: 20%;
+   bottom: 20px;
+
+}
+.sidebar_menu .social_media i {
+    color: white;
+    opacity: 0.4;
+    padding: 2px;
+    font-size: 25px;
+}
+
+/* Hover start from here  */
+
+.sidebar_menu .menu li:hover{
+    box-shadow: 0 0 6px  rgba(255, 255, 255, 0.5);
+}
+
+.sidebar_menu .social_media i:hover{
+    opacity: 1;
+    scale: 1.2;
+}
+.btn_two i:hover{
+   font-size: 30px;
+}
+.btn_one i:hover{
+   font-size: 30px;
+}
+
+#check:checked ~ .sidebar_menu{
+ left: 0px;
+}
+#check:checked ~ .btn_one{
+    opacity: 0;
+}
